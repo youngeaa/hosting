@@ -1,23 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://youngsaccessibility.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://youngsaccessibility.com/services/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://youngsaccessibility.com/contact/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://youngsaccessibility.com/faq/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
+  <url><loc>https://youngsaccessibility.com/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/accessible-bathroom-remodeling/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/doorway-widening/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/grab-bars/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/roll-in-showers/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/stair-lifts/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/vertical-platform-lifts/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/services/wheelchair-ramps/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/service-areas/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/faq/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/contact/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://youngsaccessibility.com/privacy/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
